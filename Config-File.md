@@ -1,8 +1,8 @@
 
 ## basic structure
 * each line is one config value
-* each line is setting = value without spaces
-	* \<setting>=\<value>
+* each line is setting = value with spaces between the equal sign
+	* \<setting> = \<value>
 * all values are case sensitive
 
 ## Possible Settings
